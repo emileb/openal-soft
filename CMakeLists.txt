@@ -1349,7 +1349,7 @@ if(ALSOFT_EXAMPLES AND SDL3_FOUND)
 endif()
 
 if(NOT WIN32)
-    set(LIBNAME "openal")
+    set(LIBNAME "openal-soft")
 else()
     set(LIBNAME "OpenAL32")
 endif()
