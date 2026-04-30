@@ -543,7 +543,7 @@ void LoadBufferStatic(VoiceBufferItem *buffer, VoiceBufferItem *bufferLoopItem,
             : (((dataPosInt-loopStart)%(loopEnd-loopStart)) + loopStart)};
 
         /* Load what's left of this loop iteration */
-        const size_t remaining{std::min(voiceSamples.size(), loopEnd-dataPosInt)};
+        const size_t remaining{std::min(voiceSamples.size(), loopEnd-intPos)};
         LoadSamples(voiceSamples.first(remaining), buffer->mSamples, srcChannel, intPos,
             sampleType, srcStep, buffer->mBlockAlign);
         voiceSamples = voiceSamples.subspan(remaining);
